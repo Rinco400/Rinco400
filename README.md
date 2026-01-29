@@ -58,9 +58,9 @@ Data Analysis · Visualization · Model Evaluation · Research Prototyping
 ---
 
 ## 🌐 Professional Links
-- 💼 LinkedIn: *(add your LinkedIn URL here)*  
+- 💼 LinkedIn: https://www.linkedin.com/in/as-am-mehedi-hasan-903b1919b/ 
 - 📄 Google Scholar: *(optional)*  
-- 📧 Email: *(optional professional email)*  
+- 📧 Email: mehedihasan.rinco1100@gmail.com  
 
 ---
 
